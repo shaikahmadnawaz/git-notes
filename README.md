@@ -34,7 +34,7 @@ With five minutes left before an interview, read the [cheatsheet](cheatsheet.md)
 | 11 | [Hooks, secrets and large files](11-hooks-secrets-large-files.md) | Hooks, leaked keys, LFS, shallow clones |
 | 12 | [Practice](12-practice.md) | Ten broken repositories with solutions |
 
-Related notes: [linux-notes](https://github.com/shaikahmadnawaz/linux-notes), [networking-notes](https://github.com/shaikahmadnawaz/networking-notes) and [shell-scripting-notes](https://github.com/shaikahmadnawaz/shell-scripting-notes).
+Related notes: [linux-notes](https://github.com/shaikahmadnawaz/linux-notes), [networking-notes](https://github.com/shaikahmadnawaz/networking-notes), [shell-scripting-notes](https://github.com/shaikahmadnawaz/shell-scripting-notes) and [docker-notes](https://github.com/shaikahmadnawaz/docker-notes).
 
 ## Lab machine
 
